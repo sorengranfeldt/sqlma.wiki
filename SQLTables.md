@@ -9,19 +9,23 @@ For increased performance, it is recommended to index the key, backreference and
 ## Single-value table
 This table is mandatory and the table is required to have one column that has unique values and functions as the primary key for the records.
 
-|| Purpose|| Type || Data type || Recommended name || Description ||
+| Purpose | Type | Data type | Recommended name | Description |
+| --- | --- | --- | --- | --- |
 | Primary key | Mandatory | any | {"_id"}| A column that has a unique value for every record. Typically, this column is of type string, uniqueidentifier or int/bigint. |
 | Object class | Optional | string | {"_objectclass"} | A column that holds the type of object for the record/row. |
 | Watermark | Optional | rowversion or datetime | {"_watermark"} |  If delta import is to be supported, a column of either type rowversion or datetime must exist and be updated on changes to the record. The column type must be either rowversion or datetime, no other type is currently supported. |
 | IsDeleted | Optional | bit | {"_isdeleted"} | If soft-delete is supported, a column of type _bit_ must exist. If a record is soft-deleted, this value of this column is set to _true_ (1) and if the record is not deleted, the value is either _NULL_ or _false_ (0). |
+
 Besides the columns specified above, you can have any number of column with information that your records need. You can use all data types for the columns and the MA will convert the different data types to the appropriate FIM/MIM datatype. Using the [schema](schema) XML, you can override the default data types suggested by the MA.
 ## Multi-value table
 This is a optional table and has any number of columns that are marked as multi-valued. The table must have a column that has the same type as the primary key column in the single-value table and this column is used as a back reference to an object in the single-value table.
 
-|| Purpose|| Type || Data type || Recommended name || Description ||
+| Purpose | Type | Data type | Recommended name | Description |
+| --- | --- | --- | --- | --- |
 | Backreference | Mandatory | same as primary key in single-value table | {"_refid"} | Hold the primary key of the record from the single-value table that has this multivalue record. |
 | Watermark | Optional | Same as corresponding column from single-value table | {"_watermark"} | If delta import is to be supported, a column of either type rowversion or datetime must exist and be updated on changes to the record. The column type must be either rowversion or datetime, no other type is currently supported. |
 | IsDeleted | Optional | bit | _MUST have same name as column in single-value table_ | If soft-delete is supported, a column of type _bit_ must exist. If a record is soft-deleted, this value of this column is set to _true_ (1) and if the record is not deleted, the value is either _NULL_ or _false_ (0). 
+
 Besides the columns specified above, you can have any number of column with information that your records need. You can use all data types for the columns and the MA will convert the different data types to the appropriate FIM/MIM datatype. Using the [schema](schema) XML, you can override the default data types suggested by the MA.
 
 ## Sample tables
