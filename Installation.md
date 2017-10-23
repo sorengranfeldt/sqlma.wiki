@@ -1,4 +1,3 @@
-# Installing the Management Agent
 To install the SQL Management Agent (MA) on your FIM server, all you need is the downloaded kit. The package is a packaged Management Agent.
 
 To install, complete this steps -
