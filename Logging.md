@@ -7,12 +7,12 @@ Other errors and warnings that are not caught by the MA and the logging mechanic
 
 Also, you can add the listener below to the _miiserver.exe.config.xml_ in the _Bin_ subdirectory of the Synchronization Service installation directory (typically C:\Program Files\Microsoft Forefront Identity Manager\2010\Synchronization Service\Bin)
 
-{code:xml}
+```xml
 <source name="SQL.MA" switchValue="Verbose">
   <listeners>
     <remove name='Default' />
     <add name="SQL.MA" type="System.Diagnostics.TextWriterTraceListener"  initializeData="c:\temp\SQL.MA.log" />
   </listeners>
 </source>
-{code:xml}
+```
 
