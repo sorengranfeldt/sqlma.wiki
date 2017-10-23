@@ -1,4 +1,3 @@
-# Schema
 The MA primarily reads it's schema from the specified single- and multivalued tables. However, you can to define a few things for the MA to operate to your specific needs.
 
 ## Parameters
