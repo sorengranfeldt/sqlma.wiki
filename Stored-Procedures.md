@@ -1,5 +1,7 @@
 # Stored Procedures
 ![](Stored Procedures_capture.png)
+![](images/extensions-dir.png)
+
 >The MA has the option to run stored procedures at certain points of the synchronization schedules. You can configure each Stored Procedure individually and emit some if they are not needed.
 
 The MA supports six different stored procedures -
