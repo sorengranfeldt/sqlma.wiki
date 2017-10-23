@@ -33,7 +33,7 @@ _**NOTE**_ - It is your responsibility to make sure that the values in the colum
 
 Below is a sample XML with configuration for two different object classes, person and group. As you can see below the column (attribute) _managerid_ is changed to be of type reference and the column (attribute) _organizationalid_ is overridden to be of type string. Also, for the person object class a few columns are excluded as those columns from the single-value table only relates to the group objectclass. Below there is a similar setup for the group object class using a similar pattern.
 
-{code:xml}
+```xml
 <configuration>
  <objectclasses>
   <objectclass name='person'>
@@ -63,7 +63,7 @@ Below is a sample XML with configuration for two different object classes, perso
   </objectclass>
  </objectclasses>
 </configuration>
-{code:xml}
+```
 
 ## Sample screenshot of the schema configuration
 ![](Schema_capture.png)
