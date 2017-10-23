@@ -1,4 +1,3 @@
-# SQL tables
 The MA supports two tables, a single-value table and an optional multi-value table. You can use most any type of columns for each table.
 
 The different object types can share the columns and you can exclude some columns from certain object types by specifying this in the [schema](schema) XML.
@@ -28,7 +27,7 @@ Besides the columns specified above, you can have any number of column with info
 ## Sample tables
 Below are scripts to create a sample single-value and multi-value table with all relevant attributes.
 
-{code:sql}
+```sql
 CREATE TABLE [dbo](dbo).[object](object)(
 	[_id](_id) [uniqueidentifier](uniqueidentifier) NOT NULL CONSTRAINT [DF_objects__id](DF_objects__id)  DEFAULT (newid()),
 	[_objectclass](_objectclass) [nvarchar](nvarchar)(50) NOT NULL,
@@ -46,9 +45,9 @@ CREATE TABLE [dbo](dbo).[object](object)(
 	[_id](_id) ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY](PRIMARY)
 ) ON [PRIMARY](PRIMARY)
-{code:sql}
+```
 
-{code:sql}
+```sql
 CREATE TABLE [dbo](dbo).[objectmv](objectmv)(
 	[_watermark](_watermark) [timestamp](timestamp) NOT NULL,
 	[_isdeleted](_isdeleted) [bit](bit) NULL,
@@ -58,4 +57,4 @@ CREATE TABLE [dbo](dbo).[objectmv](objectmv)(
 	[departmentname](departmentname) [nvarchar](nvarchar)(250) NULL,
 	[othertelephone](othertelephone) [nvarchar](nvarchar)(50) NULL
 ) ON [PRIMARY](PRIMARY)
-{code:sql}
+```
