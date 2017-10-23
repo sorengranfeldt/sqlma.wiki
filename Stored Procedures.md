@@ -58,7 +58,7 @@ This stored procedure takes two parameters.
 Below are a few sample stored procedures that can work as a template for building your own.
 
 This procedure template is the same for pre- and post-import, however the value of customdata could change before the call to the post-import procedure if you are using delta's, since this value is updated by the MA during import.
-{code:sql}
+```sql
 create procedure [dbo](dbo).[preimport](preimport)
 	@importtype nvarchar(50) = null,
 	@customdata nvarchar(50) = null
@@ -67,20 +67,20 @@ begin
 	-- log action to separate 'action' table
 	insert into actions ([action](action), [actiontype](actiontype), [customdata](customdata)) values ('preimport', @importtype, @customdata);
 end
-{code:sql}
+```
 
 This template procedure supports pre- and post-export calls and has the one parameter passed with value of either 'Export' or 'Full Export'
-{code:sql}
+```sql
 create procedure [dbo](dbo).[preexport](preexport)
 	@exporttype nvarchar(50) = null
 as
 begin
 	insert into actions ([action](action)) values ('preexport')
 end
-{code:sql}
+```
 
 This procedure supports pre- and post-objectexport, where  you can see that the anchor (@anchor) of the object being exported is passed along with action to be done on the particular object (@action). This template is the same for pre- and postexports.
-{code:sql}
+```sql
 create procedure [dbo](dbo).[preobjectexport](preobjectexport)
 	@anchor	uniqueidentifier,
 	@action nvarchar(50)
@@ -89,6 +89,6 @@ begin
 	-- log action to separate 'action' table
 	insert into actions ([action](action), [anchor](anchor), [modtype](modtype)) values ('preobjectexport', @anchor, @action)
 end
-{code:sql}
+```
 
 Make sure to set the type of the @anchor parameter to the same type as you are using for the primary key in the single-value table.
