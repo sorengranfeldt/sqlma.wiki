@@ -65,4 +65,5 @@ Below is a sample XML with configuration for two different object classes, perso
 ```
 
 ## Sample screenshot of the schema configuration
+(screenshot coming)
 ![](images/Schema_capture.png)
