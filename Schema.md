@@ -1,5 +1,7 @@
 The MA primarily reads it's schema from the specified single- and multivalued tables. However, you can to define a few things for the MA to operate to your specific needs.
 
+> Please note that your single-value table should contain at least one record for the schema detection to work properly.
+
 ## Parameters
 On the Connectivity tab of the MA, you need to define the different parameters and the value of the different settings determine the function and capabilities of the MA -
 
