@@ -22,7 +22,7 @@ This stored procedure takes two parameters.
 * ImportType - a string parameter having either value 'Full' or 'Delta' depending on configuration of Run Profile.
 * CustomData - a string parameter holding the delta watermark. The value type of this string will depend on the Delta Column Type selected. _Note_ that this could be 'Null' or blank so take appropriate action in stored procedure to handle this. This value can be used tom i.e. clean out old softdeleted values or do calculation of updated objects.
 
-### Pre-Import (Run after import)
+### Post-Import (Run after import)
 This stored procedure takes two parameters.
 
 * ImportType - a string parameter having either value 'Full' or 'Delta' depending on configuration of Run Profile.
