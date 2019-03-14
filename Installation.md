@@ -5,7 +5,7 @@ To install, complete this steps -
 * Close any running FIM Synchronization Service Manager instances
 * Run the Install-MA.ps1 on your FIM Synchronization Service server to install the MA.
 * Start the FIM Synchronization Service Manager program and verify that you now have the option to create  a new Management Agent of type 'Generic SQL Server'
-* Optionally, create a new eventlog sourceas described below
+* Optionally, create a new eventlog source as described below
 
 ## Creating the event log source
 This MA logs errors and warnings to the Application log on your Synchronization Service server. The MA requires an eventlog source named 'SQL Management Agent' in the Application log on the FIM Synchronization Server. If the service account has enough permissions to create the log, i.e. local administrator rights, you do not need to do anything. But if you prefer to keep the service accounts permissions to a minimum, you should create the event log source prior to using the MA.
