@@ -1,4 +1,3 @@
-# Logging and troubleshooting
 The MA uses extensive tracing throughout the code. You can get at this information in different manners. So, when configuring and creating/testing script, you can use a tool like [DebugView](http://technet.microsoft.com/en-us/sysinternals/bb896647) to catch tracing information from this MA.
 
 Make sure 'Capture Global Win32' is ticked in the Capture menu of and for a more readable tracelog in DebugView, you should remove the tickmark at "Force Carriage Returns" under Options in DebugView.
