@@ -30,6 +30,7 @@ Allowed override type for the _schematype_ value are -
 * binary
 * boolean
 * integer
+
 _**NOTE**_ - It is your responsibility to make sure that the values in the column that you choose to override, supports the type conversion, i.e. from a string type column to a number value.
 
 Below is a sample XML with configuration for two different object classes, person and group. As you can see below the column (attribute) _managerid_ is changed to be of type reference and the column (attribute) _organizationalid_ is overridden to be of type string. Also, for the person object class a few columns are excluded as those columns from the single-value table only relates to the group objectclass. Below there is a similar setup for the group object class using a similar pattern.
