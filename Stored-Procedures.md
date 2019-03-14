@@ -48,7 +48,7 @@ This stored procedure takes two parameters.
 * Anchor - the anchor value of the object being exported. Please note that this could be null if the export action is an Add and your tables are using data source generated ID's, i.e. using Identity Specification.
 * Action - a string value indicating the action that set for the exported object. Will be either 'Add', 'Replace' or 'Delete'.
 
-### Pre-ObjectExport (Run after export object)
+### Post-ObjectExport (Run after export object)
 This stored procedure takes two parameters.
 
 * Anchor - the anchor value of the object being exported. Please note that this could be null if the export action is an Add and your tables are using data source generated ID's, i.e. using Identity Specification.
