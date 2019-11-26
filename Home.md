@@ -7,6 +7,6 @@ Learn more about -
 * [Install](Installation) the Management Agent
 * [Configuring](Configuration) the Management Agent
 	* Creating [SQL tables](SQLTables)
-	* Configurating the [schema](Schema)
+	* Configurating the [parameters](Schema and parameters)
 	* Configuring [Stored Procedures](Stored-Procedures)
 * [Logging and troubleshooting](Logging)
