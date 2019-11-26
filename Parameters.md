@@ -19,6 +19,7 @@ On the Connectivity tab of the MA, you need to define the different parameters a
 * _Multivalue anchor reference column_ - Optional. This is the name column that holds the backreference ID/anchor to the single-value object table. This must be of the same type as ID/anchor column in the single-value table. You only need to specify this value if you are using a multivalue table.
 * _Delta column type_ - Optional. This is a dropdown where you specify the type of delta value that your data tables use. You can select between 'Rowversion' or 'DateTime'. This value is only used if you specify a value in the 'Delta column name' (see below)
 * _Delta column name_ - Optional. This is the name of the column that has the value indicating whether a specific row has changed. This column must be of either type 'timestamp' (recommended) or 'datetime'. This is only required if you want to support delta imports.
+* _Date format_ - Required. This date format is used to format values from any date or datetime columns in the tables. You can you any date [format specifications](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) found in the .NET Framework.
 * _XML configuration_ - using a specific XML format, you can override schema values (see more below)
 
 ## XML configuration
