@@ -1,8 +1,7 @@
 The MA primarily reads it's schema from the specified single- and multivalued tables. However, you can to define a few things for the MA to operate to your specific needs.
 
-> Please note that your single-value table should contain at least one record for the schema detection to work properly.
+> IMPORTANT - Your single-value table must contain at least one record for the schema detection to work properly.
 
-## Parameters
 On the Connectivity tab of the MA, you need to define the different parameters and the value of the different settings determine the function and capabilities of the MA -
 
 * _Connection String_ - The connection string contains the information that the provider need to know to be able to establish a connection to the database or the data file.
@@ -10,7 +9,7 @@ On the Connectivity tab of the MA, you need to define the different parameters a
 * _Username_ - this is the username for connecting to the database server
 * _Password_ - this is the password for the username that connects to the database server
 * _Tablename_ - this is the name of the single-value tablename.
-* _Tablename (multivalue)_ - Optional. This is the name of the single-value tablename.
+* _Tablename (multivalue)_ - Optional. This is the name of the multi-value tablename.
 * _Object class_ - this is a dropdown where you specify whether the object class value is fixed or column-based (a value from a specific column in the single-value table).
 * _Object class (name or column)_ - this is either the name of the fixed object class or the name of the column in the single-value table that has the object class value.
 * _Anchor column_ - this is the column name of the ID or anchor column. It's recommend to index this column and to use a column of type of 'string', 'uniqueidentifier' or 'number' for the anchor column.
@@ -19,7 +18,7 @@ On the Connectivity tab of the MA, you need to define the different parameters a
 * _Multivalue anchor reference column_ - Optional. This is the name column that holds the backreference ID/anchor to the single-value object table. This must be of the same type as ID/anchor column in the single-value table. You only need to specify this value if you are using a multivalue table.
 * _Delta column type_ - Optional. This is a dropdown where you specify the type of delta value that your data tables use. You can select between 'Rowversion' or 'DateTime'. This value is only used if you specify a value in the 'Delta column name' (see below)
 * _Delta column name_ - Optional. This is the name of the column that has the value indicating whether a specific row has changed. This column must be of either type 'timestamp' (recommended) or 'datetime'. This is only required if you want to support delta imports.
-* _Date format_ - Required. This date format is used to format values from any date or datetime columns in the tables. You can you any date [format specifications](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) found in the .NET Framework.
+* _Date format_ - Required. This date format is used to format values from any date or datetime columns in the tables. You can use any [date format specifications](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) found in the .NET Framework.
 * _XML configuration_ - using a specific XML format, you can override schema values (see more below)
 
 ## XML configuration
@@ -67,7 +66,3 @@ Below is a sample XML with configuration for two different object classes, perso
  </objectclasses>
 </configuration>
 ```
-
-## Sample screenshot of the schema configuration
-(screenshot coming)
-![](images/Schema_capture.png)
