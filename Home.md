@@ -5,8 +5,8 @@ This SQL Management Agent allows allows for administrators to synchronize data t
 Learn more about -
 
 * [Install](Installation) the Management Agent
-* [Configuring](Configuration) the Management Agent
+* [Configuring](parameters) the Management Agent
 	* Creating [SQL tables](SQLTables)
-	* Configurating the [parameters](Schema and parameters)
+	* Configurating the [schema parameters](parameters)
 	* Configuring [Stored Procedures](Stored-Procedures)
 * [Logging and troubleshooting](Logging)
