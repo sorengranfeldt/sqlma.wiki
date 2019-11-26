@@ -36,7 +36,7 @@ This stored procedure takes one parameter.
 
 * ExportType - a string parameter having either value 'Export' or 'Full Export'
 
-### Pre-Export (Run after export)
+### Post-Export (Run after export)
 This stored procedure takes one parameter.
 
 * ExportType - a string parameter having either value 'Export' or 'Full Export'
