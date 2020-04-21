@@ -15,4 +15,4 @@ This PowerShell command creates the required event log and event source on FIM S
 ```powershell
 New-EventLog -Source "SQL Management Agent" -LogName Application
 ```
-
+> IMPORTANT: You need to have at least one existing record in the single value table to be able to do schema detection or refresh schema for the MA
