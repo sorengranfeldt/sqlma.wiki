@@ -6,6 +6,7 @@ On the Connectivity tab of the MA, you need to define the different parameters a
 
 * _Connection String_ - The connection string contains the information that the provider need to know to be able to establish a connection to the database or the data file.
 	* The MA will replace {username} and {password} with the values from the parameters with the same name (see below). For now only SQL authentication is supported, however you can use Windows authentication by specifying that in the connection string. If you so choose, you should allow the service account running the Synchronization Service access to your SQL tables. Later version will support impersonating a different user for Windows authentication. You can find sample connection string at [https://www.connectionstrings.com/](https://www.connectionstrings.com/)
+	* If the password contains special characters, you can encapsulate your password in single quotes. e.g. given the password iloveachallenge; your connection string should contain Password='iloveachallenge;';, i.e. use '{password}' to have the replaced password be encapsulated in single quotes.
 * _Username_ - this is the username for connecting to the database server
 * _Password_ - this is the password for the username that connects to the database server
 * _Tablename_ - this is the name of the single-value tablename.
