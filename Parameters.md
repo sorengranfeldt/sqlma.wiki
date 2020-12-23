@@ -24,6 +24,13 @@ On the Connectivity tab of the MA, you need to define the different parameters a
 * _Date format_ - Required. This date format is used to format values from any date or datetime columns in the tables. You can use any [date format specifications](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) found in the .NET Framework.
 * _XML configuration_ - using a specific XML format, you can override schema values (see more below)
 
+## Sample SQL connection strings
+Below there are two samples of connection string that can be used for either SQL authentication or Windows authentication -
+* _SQL authentication_ - **Server=sql01.contoso.com;Database=test;Trusted_Connection=True;**
+* _Windows authentication_ - **data source=sql01.contoso.com;initial catalog=test;persist security info=true;user id={username};password={password};multipleactiveresultsets=true**
+
+For more samples for connection string, please see [https://www.connectionstrings.com/](https://www.connectionstrings.com/)
+
 ## XML configuration
 With the schema XML, you can override the defaults that the MA sets for the different columns and you can exclude (remove) some columns from selected objectclasses.
 
