@@ -1,14 +1,16 @@
 The MA primarily reads it's schema from the specified single- and multivalued tables. However, you can to define a few things for the MA to operate to your specific needs.
 
-> IMPORTANT - Your single-value table must contain at least one record for the schema detection to work properly.
+> IMPORTANT - Your tables must contain at least one record for the schema detection to work properly.
 
 On the Connectivity tab of the MA, you need to define the different parameters and the value of the different settings determine the function and capabilities of the MA -
 
+* _Authentication Type_ - Specifies whether authentication for SQL server should use SQL authentication or Windows authentication.
 * _Connection String_ - The connection string contains the information that the provider need to know to be able to establish a connection to the database or the data file.
 	* The MA will replace {username} and {password} with the values from the parameters with the same name (see below). For now only SQL authentication is supported, however you can use Windows authentication by specifying that in the connection string. If you so choose, you should allow the service account running the Synchronization Service access to your SQL tables. Later version will support impersonating a different user for Windows authentication. You can find sample connection string at [https://www.connectionstrings.com/](https://www.connectionstrings.com/)
 	* If the password contains special characters, you can encapsulate your password in single quotes. e.g. given the password iloveachallenge; your connection string should contain Password='iloveachallenge;';, i.e. use '{password}' to have the replaced password be encapsulated in single quotes.
 * _Username_ - this is the username for connecting to the database server
 * _Password_ - this is the password for the username that connects to the database server
+* _Domain_ - this is the Windows NetBIOS Domain Name for connecting to the database server (only used for Windows authentication)
 * _Tablename_ - this is the name of the single-value tablename.
 * _Tablename (multivalue)_ - Optional. This is the name of the multi-value tablename.
 * _Object class_ - this is a dropdown where you specify whether the object class value is fixed or column-based (a value from a specific column in the single-value table).
