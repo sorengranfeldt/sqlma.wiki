@@ -1,6 +1,6 @@
 ![](images/StoredProcedures_capture.png)
 
->The MA has the option to run stored procedures at certain points of the synchronization schedules. You can configure each Stored Procedure individually and emit some if they are not needed.
+>The MA has the option to run stored procedures at certain points of the synchronization schedules. You can configure each Stored Procedure individually and emit some if they are not needed. These stored procedure options can be configured on the Global Parameter page of the MA.
 
 The MA supports six different stored procedures -
 
@@ -53,6 +53,9 @@ This stored procedure takes two parameters.
 
 * Anchor - the anchor value of the object being exported. Please note that this could be null if the export action is an Add and your tables are using data source generated ID's, i.e. using Identity Specification.
 * Action - a string value indicating the action that set for the exported object. Will be either 'Add', 'Replace' or 'Delete'.
+
+### Stored Procedure Timeout
+Specify the maximum amount of seconds that any of the stored procedures is allowed to run. This setting applies to all stored procedures for the MA and therefore should be set to the highest common run time that any of the stored procedures is expected to run. A minimum value of 30 seconds and a maximum value of 99999 seconds is allowed.
 
 ## Sample SQL Stored Procedures
 Below are a few sample stored procedures that can work as a template for building your own.

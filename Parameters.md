@@ -26,8 +26,8 @@ On the Connectivity tab of the MA, you need to define the different parameters a
 
 ## Sample SQL connection strings
 Below there are two samples of connection string that can be used for either SQL authentication or Windows authentication -
-* _SQL authentication_ - **Server=sql01.contoso.com;Database=test;Trusted_Connection=True;**
-* _Windows authentication_ - **data source=sql01.contoso.com;initial catalog=test;persist security info=true;user id={username};password={password};multipleactiveresultsets=true**
+* _Windows authentication_ - **Server=sql01.contoso.com;Database=test;Trusted_Connection=True;**
+* _SQL authentication_ - **data source=sql01.contoso.com;initial catalog=test;persist security info=true;user id={username};password={password};multipleactiveresultsets=true**
 
 For more samples for connection string, please see [https://www.connectionstrings.com/](https://www.connectionstrings.com/)
 
