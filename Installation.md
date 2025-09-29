@@ -8,9 +8,9 @@ To install, complete this steps -
 * Optionally, create a new eventlog source as described below
 
 ## Creating the event log source
-This MA logs errors and warnings to the Application log on your Synchronization Service server. The MA requires an eventlog source named 'SQL Management Agent' in the Application log on the FIM Synchronization Server. If the service account has enough permissions to create the log, i.e. local administrator rights, you do not need to do anything. But if you prefer to keep the service accounts permissions to a minimum, you should create the event log source prior to using the MA.
+This MA logs errors and warnings to the Application log on your Synchronization Service server. The MA requires an event log source named 'SQL Management Agent' in the Application log on the FIM Synchronization Server. If the service account has enough permissions to create the log, i.e., local administrator rights, you do not need to do anything. But if you prefer to keep the service account's permissions to a minimum, you should create the event log source before using the MA.
 
-This PowerShell command creates the required event log and event source on FIM Synchronization Service computer (requires PowerShell 3.0 or higher and must run with administrative privileges) -
+The following PowerShell command creates the required event log and event source on the FIM Synchronization Service computer (requires PowerShell 3.0 or higher and must be run with administrative privileges). -
 
 ```powershell
 New-EventLog -Source "SQL Management Agent" -LogName Application
